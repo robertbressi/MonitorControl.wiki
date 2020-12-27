@@ -33,3 +33,9 @@ As a safety measure, automatic app startup will be disabled.
 
 Tries to hide your display's native OSD (On-Screen Display) when changing volume or brightness.
 This setting also depends on your monitor, so it may not work properly on every monitor.
+
+## Enable Mute
+
+Enables or disables the use of the `0x8D` (mute/unmute) DDC command when the mute/unmute keyboard shortcut key is pressed or when volume is set to 0. Enabling this setting can be useful for monitors which don't mute the speakers when the volume level is set to 0.
+
+This setting depends on whether your specific monitor supports the mute/unmute command, so enabling this setting may not work properly on every monitor.
